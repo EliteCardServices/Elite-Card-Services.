@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elite Card Services — information and customer support for card options offered by participating financial institutions.">
+  <meta name="theme-color" content="#080808">
+  <title>Elite Card Services | Card Information & Support</title>
+  <style>
+    :root {
+      --black: #080808;
+      --white: #ffffff;
+      --soft: #f4f4f4;
+      --muted: #a8a8a8;
+      --line: #dedede;
+      --ink: #171717;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--white);
+      font-family: Inter, Arial, Helvetica, sans-serif; line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(92%, var(--max)); margin: 0 auto; }
+    header { background: var(--black); color: var(--white); }
+    .nav {
+      min-height: 76px; display: flex; align-items: center;
+      justify-content: space-between; gap: 20px;
+    }
+    .brand { font-size: 15px; font-weight: 800; letter-spacing: 2px; }
+    .nav a { text-decoration: none; font-size: 14px; color: #e7e7e7; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .hero { padding: 82px 0 90px; border-top: 1px solid #292929; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 3px; font-size: 11px; color: #bdbdbd; font-weight: 700; }
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.04; letter-spacing: -2px; max-width: 760px; margin: 18px 0; }
+    .hero p { color: #c8c8c8; max-width: 650px; font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center;
+      min-height: 48px; padding: 0 22px; border: 1px solid var(--white);
+      background: var(--white); color: var(--black); text-decoration: none;
+      font-weight: 700; font-size: 14px; border-radius: 3px;
+    }
+    .btn.outline { background: transparent; color: var(--white); }
+    section { padding: 76px 0; }
+    .section-head { max-width: 690px; margin-bottom: 32px; }
+    .section-head h2 { font-size: clamp(28px, 4vw, 42px); line-height: 1.15; margin: 8px 0 12px; letter-spacing: -1px; }
+    .section-head p { color: #666; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      border: 1px solid var(--line); padding: 28px; min-height: 245px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card-visual {
+      height: 116px; max-width: 230px; width: 100%; border-radius: 10px;
+      padding: 16px; color: white; background: linear-gradient(135deg, #080808, #414141);
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 10px 24px #00000016;
+    }
+    .card-visual.light { background: linear-gradient(135deg, #fff, #dedede); color: #111; border: 1px solid #bbb; }
+    .chip { width: 25px; height: 19px; border: 1px solid currentColor; border-radius: 4px; opacity: .8; }
+    .card-visual small { font-size: 8px; letter-spacing: 2px; }
+    .card h3 { margin: 22px 0 5px; font-size: 21px; }
+    .card p { margin: 0; color: #666; font-size: 14px; }
+    .notice {
+      background: var(--soft); border-left: 3px solid #111; padding: 20px 22px;
+      color: #444; font-size: 14px; margin-top: 24px;
+    }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .step { border-top: 2px solid #111; padding-top: 17px; }
+    .step b { display: block; font-size: 12px; letter-spacing: 2px; margin-bottom: 10px; }
+    .step h3 { margin: 0 0 8px; font-size: 18px; }
+    .step p { color: #666; font-size: 14px; margin: 0; }
+    .dark-section { background: #080808; color: white; }
+    .dark-section .section-head p { color: #bdbdbd; }
+    .contact-panel {
+      border: 1px solid #444; padding: clamp(24px, 5vw, 48px);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .contact-panel h2 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); }
+    .contact-panel p { color: #c3c3c3; margin: 0; }
+    .contact-panel .btn { white-space: nowrap; }
+    .fine { font-size: 12px; color: #777; }
+    footer { background: #080808; color: #aaa; padding: 28px 0; border-top: 1px solid #333; font-size: 12px; }
+    footer .foot { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    @media (max-width: 720px) {
+      .nav { min-height: 66px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: 12px; }
+      .hero { padding: 64px 0 70px; }
+      section { padding: 58px 0; }
+      .cards, .steps { grid-template-columns: 1fr; }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 430px) {
+      .brand { font-size: 12px; letter-spacing: 1.3px; }
+      .nav-links a:first-child { display: none; }
+      h1 { letter-spacing: -1px; }
+    }
+  </style>
+
+<style>
+#card-types .section-intro { max-width: 760px; color: #666; line-height: 1.7; }
+#card-types .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin: 28px 0; }
+#card-types .info-card { border: 1px solid #ddd; border-radius: 14px; padding: 22px; background: #fff; }
+#card-types .info-card h3 { margin-top: 0; color: #111; }
+#card-types .info-card p { color: #555; line-height: 1.65; margin-bottom: 0; }
+#card-types .notice { background: #f4f4f4; border-left: 4px solid #111; padding: 16px 18px; line-height: 1.65; }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <div class="brand">ELITE CARD SERVICES</div>
+        <div class="nav-links">
+          <a href="#cards">Card options</a>
+          <a href="#process">How it works</a>
+          <a href="#partnerships">Partnerships</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="eyebrow">Card information & customer support</div>
+        <h1>Explore card options with clarity and confidence.</h1>
+        <p>Get general information about debit and credit card options and learn how to apply through the financial institution that issues the card.</p>
+        <div class="actions">
+          <a class="btn" href="#cards">Explore card options</a>
+          <a class="btn outline" href="https://wa.me/19715426499?text=Hello%2C%20I%27d%20like%20general%20information%20about%20your%20card%20services.">Contact on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="cards">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#777">Our information categories</div>
+          <h2>Understand the card before you apply.</h2>
+          <p>Compare the basic differences between debit and credit cards. Specific products, fees, eligibility and credit limits must be confirmed with the issuing institution.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div>
+              <div class="card-visual" aria-hidden="true">
+                <div class="chip"></div><small>DEBIT</small>
+              </div>
+              <h3>Debit cards</h3>
+              <p>Typically access funds held in a linked deposit account. Availability and features depend on the bank.</p>
+            </div>
+            <p class="fine">Apply only through an authorized bank or its approved application process.</p>
+          </article>
+          <article class="card">
+            <div>
+              <div class="card-visual light" aria-hidden="true">
+                <div class="chip"></div><small>CREDIT</small>
+              </div>
+              <h3>Credit cards</h3>
+              <p>May provide access to a bank-approved credit line. The issuer decides eligibility, credit limit, interest and fees.</p>
+            </div>
+            <p class="fine">No approval or credit limit is guaranteed.</p>
+          </article>
+        </div>
+        <div class="notice">
+          <strong>Important:</strong> Elite Card Services is an independent information and enquiry service. This website does not currently represent a bank, issue payment cards, approve credit, or generate card numbers or security codes. No bank partnership is claimed. Product listings and applications will be added only after written authorization from the relevant institution.
+        </div>
+      </div>
+    </section>
+
+    
+<section id="card-types" class="section">
+  <div class="container">
+    <p class="eyebrow">CARD GUIDE</p>
+    <h2>Types of payment and borrowing cards</h2>
+    <p class="section-intro">Different cards have different purposes. Whether a card lets you borrow money depends on the product and the issuing bank's approval.</p>
+    <div class="cards-grid">
+      <article class="info-card">
+        <h3>ATM / Debit Cards</h3>
+        <p>Linked to a bank account. Use them to withdraw cash at ATMs, pay in shops and online, and access the money already in your account. They do not normally provide a credit line.</p>
+      </article>
+      <article class="info-card">
+        <h3>Credit Cards</h3>
+        <p>Allow an approved cardholder to borrow up to a credit limit for eligible purchases or cash advances. Interest, fees and repayment rules apply. Approval and limits are decided by the issuer.</p>
+      </article>
+      <article class="info-card">
+        <h3>Prepaid Cards</h3>
+        <p>Spend money loaded onto the card. They can be useful for shopping and online payments, but they generally do not let the cardholder borrow money.</p>
+      </article>
+      <article class="info-card">
+        <h3>Secured Credit Cards</h3>
+        <p>Credit cards that usually require a refundable security deposit. The issuer sets the credit limit and reports or manages the account according to its product terms.</p>
+      </article>
+      <article class="info-card">
+        <h3>Charge Cards</h3>
+        <p>Permit approved purchases, commonly with the balance due in full by the payment date. They may not have a traditional preset spending limit; issuer terms apply.</p>
+      </article>
+      <article class="info-card">
+        <h3>Virtual Cards</h3>
+        <p>Digital card details used for online or contactless payments where supported. A virtual card may be debit, prepaid or credit; the underlying account determines whether borrowing is available.</p>
+      </article>
+      <article class="info-card">
+        <h3>Business / Corporate Cards</h3>
+        <p>Designed for eligible business spending and expense management. Depending on the issuer, they may be debit, prepaid, charge or credit products.</p>
+      </article>
+    </div>
+    <p class="notice"><strong>Important:</strong> An ATM or debit card is not automatically a borrowing card. Only an issuer-approved credit or lending product provides borrowing, and cash advances may have separate limits, fees and interest.</p>
+  </div>
+</section>
+
+<section id="process" style="background:#f5f5f5">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#777">A clear process</div>
+          <h2>How the legitimate application process works.</h2>
+          <p>Any future card service must follow the issuer's approved procedures.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <b>01 / ENQUIRE</b>
+            <h3>Ask a question</h3>
+            <p>Contact us for general information. Do not send identity documents or sensitive financial details through ordinary chat.</p>
+          </div>
+          <div class="step">
+            <b>02 / APPLY</b>
+            <h3>Apply with the issuer</h3>
+            <p>The customer completes identity checks and the application directly through the bank's approved secure channel.</p>
+          </div>
+          <div class="step">
+            <b>03 / ISSUANCE</b>
+            <h3>Issuer makes the decision</h3>
+            <p>The issuing institution approves or declines the application, sets any credit limit and arranges authorized card delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="partnerships">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#777">Partnership opportunities</div>
+          <h2>Work with Elite Card Services.</h2>
+          <p>We welcome enquiries from licensed banks, regulated card issuers, authorized programme managers, processors and approved fulfilment providers interested in discussing a compliant partnership.</p>
+        </div>
+        <div class="notice">
+          <strong>Partnership status:</strong> We are currently seeking authorized partners. We do not claim to be affiliated with any bank, card network or issuer unless a written agreement is in place. Partner names and logos will be displayed only with permission.
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/19715426499?text=Hello%2C%20I%27m%20contacting%20you%20about%20a%20potential%20business%20partnership.">Enquire about partnership</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="application-status" style="background:#f5f5f5">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#777">Application information</div>
+          <h2>Cards awaiting issuer approval.</h2>
+          <p>A card application that has not yet been approved is not an issued or usable payment card.</p>
+        </div>
+        <div class="notice">
+          <strong>Pending / not approved:</strong> Customers must wait for the issuing institution's decision. We cannot sell, promise, activate, or deliver an unapproved card as a working bank card. Only the issuer can approve an application and arrange secure card production and delivery.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#777">Transparency</div>
+          <h2>Fees, eligibility and delivery.</h2>
+          <p>All fees, card features, supported countries, delivery arrangements and eligibility criteria must be confirmed in writing by the relevant issuing institution before being advertised or collected.</p>
+        </div>
+        <p class="fine">A displayed credit limit is never a promise of approval. Credit decisions and limits are determined solely by the issuer. Never pay anyone who guarantees a credit card, a specific credit limit, or approval in exchange for an advance payment.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="dark-section">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <div class="eyebrow">Customer enquiries</div>
+            <h2>Need more information?</h2>
+            <p>Contact our team for general enquiries about card services.</p>
+            <p style="margin-top:10px;font-weight:700;color:#fff">+1 971 542 6499</p>
+          </div>
+          <a class="btn" href="https://wa.me/19715426499?text=Hello%2C%20I%27d%20like%20general%20information%20about%20your%20card%20services.">Message on WhatsApp</a>
+        </div>
+        <p class="fine" style="color:#aaa;margin-top:22px">Please do not send card numbers, CVVs, PINs, passwords, one-time passcodes, or identity documents through WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Elite Card Services. All rights reserved.</span>
+      <span>Independent information service · No bank affiliation is claimed.</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
